@@ -1,6 +1,8 @@
 ##Orbit — The Scholar’s Command Center
 https://students-orbit.lovable.app/
 
+This project has been designed for the Recode hackathon, at Mukesh Patel School of Technology Management and Engineering (MPSTME).
+
 #Overview
 
 Orbit is a futuristic, highly customizable student productivity and academic management platform designed to bring every aspect of a student’s academic life into one unified system. Instead of forcing students and professors to use multiple disconnected platforms, Orbit combines task management, academic tracking, resources, feedback, and well-being tools into a single intelligent dashboard.
@@ -88,7 +90,6 @@ Modular UI Panels
 SPA Navigation (Single Page Application)
 Interactive Resource Preview System
 
-#Impact
 Orbit is not just a productivity tool — it is a decision-making system for students and a guidance system for professors. It reduces academic chaos by turning scattered information into structured, actionable insights.
 
 #Conclusion
